@@ -2,17 +2,17 @@ export const portfolioData = {
   hero: {
     greeting: "Hi, I'm Nur Ihsanudin",
     headline: "Accidentally entered the nuclear field. Stayed because it turned out to be fun.",
-    subline: "Electronics & Nuclear Instrumentation student at Poltek Nuklir (BRIN), tinkers with sensors, code, papers, and ML models.",
+    subline: "Electronics Instrumentation student at Polytechnic Institute of Nuclear Technology. I build hardware that doesn't melt, write code that compiles (eventually), and train ML models that occasionally predict the right things.",
     roles: ["Instrumentation Enthusiast", "Web Developer", "Accidental Nuclear Person", "ML Tinkerer"]
   },
   about: {
-    story: "I entered my major somewhat by accident, but quickly discovered a passion for making things work. My interests span across nuclear instrumentation, web development, and machine learning. My core theme is simple: building things that don't work at first, debugging them relentlessly at 2 AM, and eventually making them work perfectly.",
+    story: "I didn't plan to be a nuclear guy. I just wanted to build cool electronics. But somewhere between learning sensor protocols and calibrating radiation detectors, I realized that making complex hardware talk to modern web interfaces is incredibly fun.\n\nNow, my world revolves around a three-part loop: building an embedded system, training a machine learning model to understand its data, and creating a sleek web app to visualize it. I thrive on solving the kind of bugs that require reading 40-page datasheets at 2 AM.",
     quickFacts: [
-      "D4 Electronics & Nuclear Instrumentation, Poltek Nuklir (BRIN) — 6th Semester, GPA 3.84",
-      "Focus: Nuclear Instrumentation, Embedded Systems, Web Dev, ML",
-      "Currently learning: Git, GitHub, Python, Bash",
+      "B.A.Sc in Electronics Instrumentation, Polytechnic Institute of Nuclear Technology — 6th Semester, GPA 3.84",
+      "Focus Areas: Nuclear Instrumentation, Embedded Systems, Web Dev, ML",
+      "Current Obsessions: Advanced React Patterns, Deep Learning architectures",
       "Incoming Intern at PTCS (AI-PSG Division), July 2026 – January 2027",
-      "Bilingual: Indonesian & English"
+      "Languages: Fluent in Indonesian, English, and Python tracebacks"
     ]
   },
   projects: [
@@ -28,16 +28,6 @@ export const portfolioData = {
       whatWentWrong: "Debugging the interactive visualization took longer than learning the actual physics behind it."
     },
     {
-      id: "pkm-simulator",
-      title: "Radiation Dose Rate Simulation",
-      category: "Web Development",
-      description: "A React + Python simulator for nuclear power plant scenarios (PLTN).",
-      tech: ["React", "Python", "WebSockets"],
-      link: "#",
-      featured: false,
-      whatWentWrong: "Tried to sync React state with Python backend. The reactor 'melted' in the UI multiple times."
-    },
-    {
       id: "reactor-lstm",
       title: "Reactor Data Prediction Model",
       category: "Machine Learning",
@@ -48,6 +38,16 @@ export const portfolioData = {
       whatWentWrong: "Spent 3 days fixing RMSE spikes, turns out I forgot to normalize the validation set."
     },
     {
+      id: "pkm-simulator",
+      title: "Radiation Dose Rate Simulation",
+      category: "Web Development",
+      description: "A React + Python simulator for nuclear power plant scenarios (PLTN).",
+      tech: ["React", "Python", "WebSockets"],
+      link: "#",
+      featured: false,
+      whatWentWrong: "Tried to sync React state with Python backend. The reactor 'melted' in the UI multiple times."
+    },
+    {
       id: "fire-warning",
       title: "Fire Early Warning System",
       category: "Embedded & IoT",
@@ -56,37 +56,29 @@ export const portfolioData = {
       link: "#",
       featured: false,
       whatWentWrong: "The flame sensor was too sensitive. It triggered an alarm when someone lit a stove 10 meters away."
-    },
-    {
-      id: "adc-timing",
-      title: "ADC Timing Debug on ADS1115",
-      category: "Embedded & IoT",
-      description: "Rewritten data logger using smbus2 for direct I2C access after finding timing issues.",
-      tech: ["I2C", "smbus2", "Python"],
-      link: "#",
-      featured: false,
-      whatWentWrong: "Lost hair over I2C timing mismatch until I read the 40-page datasheet at 3 AM."
     }
   ],
   papers: [
     {
-      title: "INITE evaluation using Wilcoxon Signed-Rank Test",
-      type: "AIP Conference Proceedings",
-      summary: "Statistical evaluation of the INITE platform's effectiveness in improving nuclear literacy among students.",
-      pdfLink: "/docs/inite-paper.pdf",
-      doi: "10.1063/x.xxxxxxx"
+      title: "Evaluating INITE: A Gamified Nuclear Education Website For Improving Public Understanding And Perception",
+      type: "Conference Proceeding (Under Review)",
+      language: "English",
+      summary: "A mixed-methods pre-experimental study showing that the INITE platform significantly improves users' conceptual understanding of nuclear physics (N-Gain 83.33%) and shifts public perception from fear-based associations to positive, understanding-based views.",
+      pdfLink: "/docs/inite-paper.pdf"
     },
     {
-      title: "HTGR Follow-Up Training Course (BRIN-JAEA)",
-      type: "Reflective Post",
-      summary: "A comprehensive reflection on the high-temperature gas-cooled reactor training course, discussing technical insights and potential applications.",
-      pdfLink: "#"
-    },
-    {
-      title: "Studi Lebar Window Spektroskopi",
+      title: "Study of the Effect of Energy Window Width on Spectrum of Gamma Radiation Sources Using Nuclear Instrumentation Module System and NaI(Tl) Detector",
       type: "Scientific Paper",
-      summary: "Studi mengenai pengaruh penyesuaian lebar window pada sistem pengukuran spektroskopi nuklir.",
+      language: "Indonesian",
+      summary: "Gamma spectroscopy experiment analyzing the effect of Upper Level Discriminator (ULD) and Lower Level Discriminator (LLD) parameter variations on a Timing Single Channel Analyzer (TSCA). The study concluded that a window width configuration of 0.4 V provides the optimal resolution for the Co-60 spectrum.",
       pdfLink: "/docs/Studi-lebar-window-spektroskopi.pdf"
+    },
+    {
+      title: "A Review of the Utilization of Simulation Websites for Education and Enhancing Public Understanding of Nuclear Energy",
+      type: "Scientific Paper",
+      language: "Indonesian",
+      summary: "A Systematic Literature Review (SLR) and case study evaluating the effectiveness of web-based simulation media in improving public understanding of nuclear energy. The study highlights that interactive simulations effectively convey complex information and have significant potential to reduce radiophobia and improve public acceptance of nuclear power plants.",
+      pdfLink: "/docs/kti-sem4.pdf"
     }
   ],
   experience: [
@@ -103,14 +95,16 @@ export const portfolioData = {
   ],
   certifications: [
     {
-      name: "HTGR Follow-Up Training Course",
+      name: "HTGR Follow-Up Training Course (BRIN-JAEA)",
       issuer: "KSTE A. Baiquni, Yogyakarta",
-      date: "May 2026"
+      date: "May 2026",
+      description: "A comprehensive training course on the High-Temperature Gas-cooled Reactor (HTGR), focusing on technical insights, safety mechanisms, and potential applications in advanced nuclear systems."
     },
     {
       name: "IAEA Basic Training on Safeguards",
       issuer: "IAEA",
-      date: "January 2026"
+      date: "January 2026",
+      description: "Fundamental training on international nuclear safeguards and non-proliferation, covering the verification processes for the peaceful use of nuclear materials and facilities."
     }
   ],
   skills: {

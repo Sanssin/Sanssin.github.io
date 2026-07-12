@@ -22,11 +22,12 @@ export default function Papers() {
         {portfolioData.papers.map((paper, index) => (
           <motion.div
             key={index}
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: index * 0.1 }}
-            className="flex flex-col md:flex-row gap-6 bg-slate-900 border border-slate-800 rounded-lg p-6 hover:border-slate-700 transition-colors"
+            initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50, scale: 0.95 }}
+            whileInView={{ opacity: 1, x: 0, scale: 1 }}
+            viewport={{ once: true, margin: "-50px" }}
+            transition={{ duration: 0.6, delay: index * 0.1, type: "spring", bounce: 0.4 }}
+            whileHover={{ scale: 1.02 }}
+            className="flex flex-col md:flex-row gap-6 bg-slate-900 border border-slate-800 rounded-xl p-6 hover:border-accent/30 hover:shadow-lg hover:shadow-accent/5 transition-all"
           >
             <div className="bg-slate-800/50 p-4 rounded-lg flex items-center justify-center shrink-0 w-16 h-16">
               <FileText className="text-accent" size={24} />
@@ -37,6 +38,12 @@ export default function Papers() {
                 <span className="px-3 py-1 bg-accent/10 text-accent rounded-full text-xs font-mono">
                   {paper.type}
                 </span>
+                {/* @ts-expect-error - language is optional */}
+                {"language" in paper && paper.language && (
+                  <span className="px-3 py-1 bg-slate-800 text-slate-300 rounded-full text-xs font-mono">
+                    {paper.language as string}
+                  </span>
+                )}
                 {paper.doi && (
                   <span className="text-xs text-slate-500 font-mono flex items-center gap-1">
                     <LinkIcon size={12} /> {paper.doi}

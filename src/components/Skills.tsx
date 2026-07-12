@@ -23,21 +23,23 @@ export default function Skills() {
         {categories.map((cat, idx) => (
           <motion.div
             key={idx}
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: idx * 0.1 }}
+            initial={{ opacity: 0, y: 30, scale: 0.95 }}
+            whileInView={{ opacity: 1, y: 0, scale: 1 }}
+            viewport={{ once: true, margin: "-50px" }}
+            transition={{ duration: 0.5, delay: idx * 0.15, type: "spring", bounce: 0.5 }}
+            className="bg-slate-900/50 border border-slate-800/50 rounded-xl p-6 hover:bg-slate-800/50 hover:border-accent/30 transition-colors"
           >
-            <h3 className="text-lg font-bold text-slate-200 mb-4 font-mono">{cat.title}</h3>
-            <div className="flex flex-col gap-3">
+            <h3 className="text-lg font-bold text-slate-200 mb-6 font-mono">{cat.title}</h3>
+            <div className="flex flex-col gap-4">
               {cat.data.map((skill, sIdx) => (
-                <div 
-                  key={sIdx} 
-                  className={`flex items-center gap-3 ${cat.dimmed ? "text-slate-500" : "text-slate-300"}`}
+                <motion.div 
+                  key={sIdx}
+                  whileHover={{ x: 5, color: "#64ffda" }}
+                  className={`flex items-center gap-3 cursor-default transition-colors ${cat.dimmed ? "text-slate-500" : "text-slate-300"}`}
                 >
-                  <span className="text-accent">▹</span>
+                  <span className="text-accent/70 text-sm">▹</span>
                   <span>{skill}</span>
-                </div>
+                </motion.div>
               ))}
             </div>
           </motion.div>

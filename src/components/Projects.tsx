@@ -15,12 +15,13 @@ export default function Projects() {
         {portfolioData.projects.map((project, index) => (
           <motion.div
             key={project.id}
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: index * 0.1 }}
-            className={`group relative bg-slate-900 border border-slate-800 rounded-lg p-6 hover:border-accent/50 transition-colors flex flex-col ${
-              project.featured ? "lg:col-span-2 bg-slate-800/20" : ""
+            initial={{ opacity: 0, y: 40, scale: 0.95 }}
+            whileInView={{ opacity: 1, y: 0, scale: 1 }}
+            viewport={{ once: true, margin: "-50px" }}
+            transition={{ duration: 0.6, delay: index * 0.1, type: "spring", bounce: 0.4 }}
+            whileHover={{ y: -8 }}
+            className={`group relative bg-slate-900 border border-slate-800 rounded-xl p-8 hover:border-accent/50 hover:shadow-2xl hover:shadow-accent/10 transition-all flex flex-col ${
+              project.featured ? "lg:col-span-2 bg-slate-800/30" : ""
             }`}
           >
             <div className="flex justify-between items-start mb-4">
@@ -43,7 +44,6 @@ export default function Projects() {
             </div>
 
             <div className="flex flex-wrap gap-4 mb-6">
-              {/* @ts-expect-error - demoLink is optional */}
               {"demoLink" in project && project.demoLink && (
                 <a href={project.demoLink as string} target="_blank" rel="noreferrer" className="px-4 py-2 bg-accent/10 text-accent hover:bg-accent hover:text-slate-900 border border-accent rounded font-mono text-sm transition-colors flex items-center gap-2">
                   <ExternalLink size={16} /> Live Demo
