@@ -19,6 +19,7 @@ export const portfolioData = {
     {
       id: "inite",
       title: "INITE (Indonesia Nuclear Interactive Website)",
+      period: "Dec 2024 – Present",
       category: "Web Development",
       description: "Interactive nuclear science literacy platform. This is my flagship project aimed at making nuclear concepts accessible and engaging.",
       tech: ["React.js", "Python", "FastAPI", "Vanilla CSS"],
@@ -29,33 +30,70 @@ export const portfolioData = {
     },
     {
       id: "reactor-lstm",
-      title: "Reactor Data Prediction Model",
+      title: "Kartini Reactor Power Prediction using LSTM",
+      period: "Feb 2026 – Present",
       category: "Machine Learning",
-      description: "Predicting reactor power parameters using Long Short-Term Memory (LSTM) neural networks.",
-      tech: ["Python", "TensorFlow/Keras", "Pandas"],
-      link: "https://github.com/sanssin/kartini-reactor-power-prediction",
-      featured: true,
-      whatWentWrong: "Spent 3 days fixing RMSE spikes, turns out I forgot to normalize the validation set."
-    },
-    {
-      id: "pkm-simulator",
-      title: "Radiation Dose Rate Simulation",
-      category: "Web Development",
-      description: "A React + Python simulator for nuclear power plant scenarios (PLTN).",
-      tech: ["React", "Python", "WebSockets"],
+      description: "A Stacked LSTM deep learning model predicting TRIGA Mark II reactor power dynamics based on physical reactivity proxy and control rod movements. Built with an interactive Streamlit simulator.",
+      tech: ["Python", "TensorFlow", "Streamlit"],
       link: "#",
-      featured: false,
-      whatWentWrong: "Tried to sync React state with Python backend. The reactor 'melted' in the UI multiple times."
+      featured: true,
+      whatWentWrong: "The model initially got lazy and only predicted steady-states. Had to aggressively downsample the steady-state data to force it to learn actual reactor transients."
+    },
+
+    {
+      id: "pwr-simulation",
+      title: "Pressurized Water Reactor Simulator",
+      period: "Oct 2025 – Jul 2026",
+      category: "Embedded & IoT",
+      description: "A hardware-integrated Pressurized Water Reactor simulator using a single Raspberry Pi 4. Features a multi-process architecture handling touchscreen HMI, Auto-SCRAM thermodynamics, and direct GPIO control for servos, pumps, and steam generators.",
+      tech: ["Raspberry Pi 4", "Python", "Hardware I/O"],
+      link: "https://github.com/sanssin/pkm-simulator-PLTN",
+      featured: true,
+      whatWentWrong: "Simulating reactor cooling flow realistically with tiny water pumps caused a minor flood on my desk."
     },
     {
       id: "fire-warning",
       title: "Fire Early Warning System",
+      period: "May 2026 – Jun 2026",
       category: "Embedded & IoT",
       description: "A Raspberry Pi-based system using DHT22, MQ135, and flame sensors with Telegram alerts.",
       tech: ["Raspberry Pi", "Python", "Sensors"],
       link: "#",
       featured: false,
       whatWentWrong: "The flame sensor was too sensitive. It triggered an alarm when someone lit a stove 10 meters away."
+    },
+    {
+      id: "radioactive-decay",
+      title: "Radioactive Decay Activity Calculator",
+      period: "May 2024 – Jun 2024",
+      category: "Web Development",
+      description: "A web-based application to calculate radioactive activity and visualize decay curves based on half-life.",
+      tech: ["HTML/CSS", "JavaScript", "Chart.js"],
+      link: "#",
+      featured: false,
+      whatWentWrong: "Calculating exponential decay over billions of years resulted in JavaScript floating-point math errors."
+    },
+    {
+      id: "smart-irrigation",
+      title: "Smart Irrigation System",
+      period: "Oct 2024 – Nov 2024",
+      category: "Embedded & IoT",
+      description: "A time-based automated irrigation system integrating an RTC module to control pump activation.",
+      tech: ["Arduino", "RTC", "Relays"],
+      link: "#",
+      featured: false,
+      whatWentWrong: "Wired the relay backwards. The pump watered the plants when it was supposed to be off."
+    },
+    {
+      id: "parking-spot",
+      title: "Parking Spot Detection System",
+      period: "Nov 2024",
+      category: "Machine Learning",
+      description: "Automated parking availability detection system using computer vision and Raspberry Pi camera.",
+      tech: ["Raspberry Pi Camera", "Python", "OpenCV"],
+      link: "#",
+      featured: false,
+      whatWentWrong: "The computer vision model mistook a stray cat for a parked motorcycle."
     }
   ],
   papers: [
@@ -83,14 +121,24 @@ export const portfolioData = {
   ],
   experience: [
     {
+      role: "Student Worker – Computer and Technical Design Laboratory",
+      company: "Polytechnic Institute of Nuclear Technology",
+      period: "May 2024 – Jun 2024"
+    },
+    {
+      role: "Head of Research and Technology Division",
+      company: "Student Association of Instrumentation Electronics",
+      period: "Jan 2025 – Dec 2025"
+    },
+    {
+      role: "Student Worker – Nuclear Instrumentation Laboratory",
+      company: "Polytechnic Institute of Nuclear Technology",
+      period: "Feb 2025 – Mar 2025"
+    },
+    {
       role: "Incoming Intern, AI-PSG Division",
       company: "PT Control Systems Arena Para Nusa (PTCS)",
       period: "July 2026 – January 2027"
-    },
-    {
-      role: "Freelance ML Trainer",
-      company: "Self-Employed",
-      period: "2024 - Present"
     }
   ],
   certifications: [
@@ -105,6 +153,24 @@ export const portfolioData = {
       issuer: "IAEA",
       date: "January 2026",
       description: "Fundamental training on international nuclear safeguards and non-proliferation, covering the verification processes for the peaceful use of nuclear materials and facilities."
+    },
+    {
+      name: "Gemini Certified Student University",
+      issuer: "Google for Education",
+      date: "2025",
+      description: "Certification demonstrating proficiency in applying generative AI and Google Gemini for academic and educational workflows."
+    },
+    {
+      name: "Data Visualization & Python Programming Fundamentals",
+      issuer: "Dicoding Indonesia",
+      date: "2024",
+      description: "Foundational certifications in data manipulation, visualization, and Python logic."
+    },
+    {
+      name: "Introduction to Javascript",
+      issuer: "Sololearn",
+      date: "2024",
+      description: "Core JavaScript programming concepts and DOM manipulation."
     }
   ],
   skills: {

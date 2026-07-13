@@ -14,20 +14,20 @@ export default function About() {
       <motion.div 
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-100px" }}
+        viewport={{ once: false, margin: "-100px" }}
         transition={{ duration: 0.8 }}
         className="max-w-7xl mx-auto"
       >
         <div className="flex items-center gap-4 mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-slate-100">About Me</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 dark:text-slate-100">About Me</h2>
           <div className="h-[1px] bg-gradient-to-r from-slate-700 to-transparent flex-1" />
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-12 items-center">
           {/* Story Side */}
-          <div className="space-y-6 text-slate-300 text-lg leading-relaxed relative">
+          <div className="space-y-6 text-slate-700 dark:text-slate-300 text-lg leading-relaxed relative">
             {/* Giant quote mark decoration */}
-            <div className="absolute -left-8 -top-10 text-8xl text-slate-800 font-serif opacity-30 select-none">&ldquo;</div>
+            <div className="absolute -left-8 -top-10 text-8xl text-slate-200 dark:text-slate-800 font-serif opacity-30 select-none">&ldquo;</div>
             
             {story.split('\n\n').map((paragraph, i) => (
               <p key={i} className="relative z-10">{paragraph}</p>
@@ -35,9 +35,9 @@ export default function About() {
           </div>
 
           {/* Terminal Side */}
-          <div className="bg-[#0A0A0A] border border-slate-800 rounded-xl overflow-hidden shadow-2xl font-mono text-sm relative group">
+          <div className="bg-slate-50 dark:bg-[#0A0A0A] border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden shadow-2xl font-mono text-sm relative group">
             {/* Terminal Header */}
-            <div className="bg-slate-900/80 px-4 py-3 flex items-center border-b border-slate-800/80">
+            <div className="bg-slate-100/80 dark:bg-slate-900/80 px-4 py-3 flex items-center border-b border-slate-200 dark:border-slate-800/80">
               <div className="flex gap-2">
                 <div className="w-3 h-3 rounded-full bg-red-500/80 group-hover:bg-red-500 transition-colors"></div>
                 <div className="w-3 h-3 rounded-full bg-yellow-500/80 group-hover:bg-yellow-500 transition-colors"></div>
@@ -54,7 +54,7 @@ export default function About() {
                 <Terminal size={18} />
                 <span className="font-bold tracking-wider">./system_info.sh</span>
               </div>
-              <ul className="space-y-5 text-slate-300">
+              <ul className="space-y-5 text-slate-700 dark:text-slate-300">
                 {quickFacts.map((fact, index) => {
                   // Bold the label if it has a colon
                   const hasColon = fact.includes(': ');
@@ -64,7 +64,7 @@ export default function About() {
                       <li key={index} className="flex items-start gap-3">
                         <span className="text-accent/70 mt-0.5 select-none">❯</span>
                         <span>
-                          <strong className="text-slate-100">{label}:</strong> {rest.join(': ')}
+                          <strong className="text-slate-900 dark:text-slate-100">{label}:</strong> {rest.join(': ')}
                         </span>
                       </li>
                     );

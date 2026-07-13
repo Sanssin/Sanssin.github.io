@@ -3,6 +3,7 @@ import About from "@/components/About";
 import Projects from "@/components/Projects";
 import Papers from "@/components/Papers";
 import Skills from "@/components/Skills";
+import Experience from "@/components/Experience";
 import Certifications from "@/components/Certifications";
 import { Mail } from "lucide-react";
 
@@ -36,12 +37,13 @@ export default function Home() {
       <About />
       <Projects />
       <Papers />
+      <Experience />
       <Certifications />
       <Skills />
       
       {/* Footer / Contact */}
-      <footer id="contact" className="py-20 px-6 md:px-20 text-center border-t border-slate-900 mt-20">
-        <h2 className="text-3xl md:text-5xl font-bold text-slate-100 mb-8 max-w-2xl mx-auto leading-tight">
+      <footer id="contact" className="py-20 px-6 md:px-20 text-center border-t border-slate-200 dark:border-slate-900 mt-20">
+        <h2 className="text-3xl md:text-5xl font-bold text-slate-900 dark:text-slate-100 mb-8 max-w-2xl mx-auto leading-tight">
           Need someone who can start up a reactor or fix a bug at 2 AM?
         </h2>
         <p className="text-xl text-accent mb-10">I'm your guy.</p>
@@ -58,7 +60,7 @@ export default function Home() {
             href="https://www.linkedin.com/in/nur-ihsanudin" 
             target="_blank"
             rel="noreferrer"
-            className="flex items-center gap-2 px-6 py-3 border border-slate-700 hover:border-accent text-slate-300 hover:text-accent rounded transition-colors"
+            className="flex items-center gap-2 px-6 py-3 border border-slate-300 dark:border-slate-700 hover:border-accent text-slate-700 dark:text-slate-300 hover:text-accent rounded transition-colors"
           >
             <LinkedinIcon size={20} />
             <span>LinkedIn</span>
@@ -67,7 +69,7 @@ export default function Home() {
             href="https://github.com/Sanssin" 
             target="_blank"
             rel="noreferrer"
-            className="flex items-center gap-2 px-6 py-3 border border-slate-700 hover:border-accent text-slate-300 hover:text-accent rounded transition-colors"
+            className="flex items-center gap-2 px-6 py-3 border border-slate-300 dark:border-slate-700 hover:border-accent text-slate-700 dark:text-slate-300 hover:text-accent rounded transition-colors"
           >
             <GithubIcon size={20} />
             <span>GitHub</span>
@@ -76,7 +78,7 @@ export default function Home() {
             href="https://www.instagram.com/lhsxn_n" 
             target="_blank"
             rel="noreferrer"
-            className="flex items-center gap-2 px-6 py-3 border border-slate-700 hover:border-accent text-slate-300 hover:text-accent rounded transition-colors"
+            className="flex items-center gap-2 px-6 py-3 border border-slate-300 dark:border-slate-700 hover:border-accent text-slate-700 dark:text-slate-300 hover:text-accent rounded transition-colors"
           >
             <InstagramIcon size={20} />
             <span>Instagram</span>

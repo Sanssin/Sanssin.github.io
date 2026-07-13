@@ -30,10 +30,10 @@ export default function Hero() {
         <p className="text-accent font-mono mb-4 text-lg md:text-xl">
           {greeting}
         </p>
-        <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6 text-slate-100">
+        <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6 text-slate-900 dark:text-slate-100">
           {headline}
         </h1>
-        <p className="text-xl md:text-2xl text-slate-400 mb-4">
+        <p className="text-xl md:text-2xl text-slate-600 dark:text-slate-400 mb-4">
           {subline}
         </p>
         <div className="text-accent font-mono text-lg md:text-xl h-8 mb-10 flex items-center">
@@ -58,7 +58,7 @@ export default function Hero() {
           <a href="#projects" className="px-6 py-3 bg-accent text-slate-950 font-semibold rounded hover:bg-accent-hover transition-colors">
             View Projects
           </a>
-          <a href="#papers" className="px-6 py-3 border border-slate-700 hover:border-accent text-slate-300 hover:text-accent transition-colors rounded">
+          <a href="#papers" className="px-6 py-3 border border-slate-300 dark:border-slate-700 hover:border-accent text-slate-700 dark:text-slate-300 hover:text-accent transition-colors rounded">
             Read My Papers
           </a>
         </div>

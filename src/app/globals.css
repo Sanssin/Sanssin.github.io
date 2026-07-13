@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
 @theme {
   --color-accent: #00ffcc; /* Cyber Teal/Green accent */
   --color-accent-hover: #00d9ac;
