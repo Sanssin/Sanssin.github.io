@@ -47,9 +47,9 @@ export default function Papers() {
                       {paper.language}
                     </span>
                   )}
-                  {paper.doi && (
+                  {"doi" in paper && (paper as any).doi && (
                     <span className="text-xs text-slate-500 font-mono flex items-center gap-1">
-                      <LinkIcon size={12} /> {paper.doi}
+                      <LinkIcon size={12} /> {(paper as any).doi}
                     </span>
                   )}
                 </div>
