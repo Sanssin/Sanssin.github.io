@@ -1,18 +1,14 @@
-# Nur Ihsanudin - Personal Portfolio
+# Nur Ihsanudin - Personal Portfolio ⚛️
 
-Welcome to the repository for my personal portfolio website.
+Personal portfolio showcasing my work across Nuclear Instrumentation, Embedded Systems, Machine Learning, and Web Development.
 
-🚧 **Currently Under Construction** 🚧
+[**🌐 View Live Site**](https://sanssin.github.io)
 
-This website is currently being built. It will showcase my projects across various fields:
-- Embedded Systems & IoT (Raspberry Pi, Arduino, Sensors)
-- Web Development (React, Next.js, Laravel)
-- Machine Learning (Python, Time-series prediction)
-- Academic Papers & Reports
+### Tech Stack
+- **Framework**: Next.js (App Router)
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **Hosting**: GitHub Pages
 
-## Tech Stack
-- Next.js (App Router)
-- Tailwind CSS
-- Framer Motion
-
-Stay tuned!
+---
+*Accidentally entered the nuclear field. Stayed because it turned out to be fun.*

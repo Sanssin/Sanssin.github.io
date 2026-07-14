@@ -55,11 +55,14 @@ export default function Hero() {
         </div>
 
         <div className="flex flex-wrap gap-4">
-          <a href="#projects" className="px-6 py-3 bg-accent text-slate-950 font-semibold rounded hover:bg-accent-hover transition-colors">
+          <a href="#projects" className="px-6 py-3 bg-accent text-slate-950 font-semibold rounded hover:bg-accent-hover transition-colors shadow-[0_0_15px_rgba(0,255,204,0.3)]">
             View Projects
           </a>
-          <a href="#papers" className="px-6 py-3 border border-slate-300 dark:border-slate-700 hover:border-accent text-slate-700 dark:text-slate-300 hover:text-accent transition-colors rounded">
-            Read My Papers
+          <a href="/docs/resume.pdf" target="_blank" rel="noopener noreferrer" className="px-6 py-3 bg-slate-800/50 dark:bg-slate-900 text-accent border border-accent hover:bg-accent/10 font-semibold rounded transition-colors flex items-center gap-2">
+            Download Resume
+          </a>
+          <a href="#papers" className="px-6 py-3 border border-slate-300 dark:border-slate-700 hover:border-slate-400 dark:hover:border-slate-500 text-slate-700 dark:text-slate-300 rounded transition-colors">
+            Read Papers
           </a>
         </div>
       </motion.div>

@@ -1,10 +1,13 @@
+import dynamic from 'next/dynamic';
 import Hero from "@/components/Hero";
 import About from "@/components/About";
-import Projects from "@/components/Projects";
-import Papers from "@/components/Papers";
-import Skills from "@/components/Skills";
-import Experience from "@/components/Experience";
-import Certifications from "@/components/Certifications";
+
+// Lazy load below-the-fold components to drastically reduce initial load time
+const Projects = dynamic(() => import("@/components/Projects"));
+const Papers = dynamic(() => import("@/components/Papers"));
+const Skills = dynamic(() => import("@/components/Skills"));
+const Experience = dynamic(() => import("@/components/Experience"));
+const Certifications = dynamic(() => import("@/components/Certifications"));
 import { Mail } from "lucide-react";
 
 const LinkedinIcon = ({ size = 20 }) => (

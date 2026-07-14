@@ -12,6 +12,18 @@ const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mon
 export const metadata: Metadata = {
   title: "Nur Ihsanudin | Portfolio",
   description: "Electronics & Nuclear Instrumentation student. Tinkers with sensors, code, and ML models.",
+  openGraph: {
+    title: "Nur Ihsanudin | Portfolio",
+    description: "Electronics & Nuclear Instrumentation student. Tinkers with sensors, code, and ML models.",
+    url: "https://sanssin.github.io",
+    siteName: "Nur Ihsanudin Portfolio",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Nur Ihsanudin | Portfolio",
+    description: "Electronics & Nuclear Instrumentation student. Tinkers with sensors, code, and ML models.",
+  },
 };
 
 export default function RootLayout({
@@ -20,7 +32,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning className="scroll-smooth">
+    <html lang="en" suppressHydrationWarning className="scroll-smooth" data-scroll-behavior="smooth">
       <body className={`${inter.variable} ${jetbrainsMono.variable} font-sans bg-white dark:bg-slate-950 text-slate-800 dark:text-slate-200 antialiased transition-colors duration-300`}>
         <ThemeProvider
           attribute="class"

@@ -44,7 +44,7 @@ export default function About() {
                 <div className="w-3 h-3 rounded-full bg-green-500/80 group-hover:bg-green-500 transition-colors"></div>
               </div>
               <div className="flex-1 flex justify-center text-xs text-slate-500 select-none">
-                nur_ihsanudin@macbook:~
+                nur_ihsanudin@ubuntu:~
               </div>
             </div>
             
