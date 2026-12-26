@@ -57,6 +57,13 @@ export default function Experience() {
                     </span>
                     <h3 className="text-xl font-bold text-slate-900 dark:text-slate-100 mb-1 group-hover:text-accent transition-colors duration-300">{exp.role}</h3>
                     <p className="text-slate-600 dark:text-slate-400 font-mono text-sm">{exp.company}</p>
+                    {exp.highlights && (
+                      <ul className="mt-4 pt-4 border-t border-slate-200 dark:border-slate-800 space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                        {exp.highlights.map((item) => (
+                          <li key={item}>{item}</li>
+                        ))}
+                      </ul>
+                    )}
                   </div>
                 </div>
                 </motion.div>

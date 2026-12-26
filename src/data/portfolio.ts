@@ -8,10 +8,10 @@ export const portfolioData = {
   about: {
     story: "I didn't plan to be a nuclear guy. I just wanted to build cool electronics. But somewhere between learning sensor protocols and calibrating radiation detectors, I realized that making complex hardware talk to modern web interfaces is incredibly fun.\n\nNow, my world revolves around a three-part loop: building an embedded system, training a machine learning model to understand its data, and creating a sleek web app to visualize it. I thrive on solving the kind of bugs that require reading 40-page datasheets at 2 AM.",
     quickFacts: [
-      "B.A.Sc in Electronics Instrumentation, Polytechnic Institute of Nuclear Technology — 6th Semester, GPA 3.84",
+      "B.A.Sc in Electronics Instrumentation, Polytechnic Institute of Nuclear Technology — 7th Semester, GPA 3.83",
       "Focus Areas: Nuclear Instrumentation, Embedded Systems, Web Dev, ML",
       "Current Obsessions: Advanced React Patterns, Deep Learning architectures",
-      "Incoming Intern at PTCS (AI-PSG Division), July 2026 – January 2027",
+      "Intern at PTCS (AI-PSG Division), July 2026 – January 2027",
       "Languages: Fluent in Indonesian, English, and Python tracebacks"
     ]
   },
@@ -24,7 +24,7 @@ export const portfolioData = {
       description: "Interactive nuclear science literacy platform. This is my flagship project aimed at making nuclear concepts accessible and engaging.",
       tech: ["React.js", "Python", "FastAPI", "Vanilla CSS"],
       link: "https://github.com/sanssin/inite",
-      demoLink: "https://inite-polteknuklir.site",
+      demoLink: "", // server subscription ended; set the URL to bring back the Live Demo button
       featured: true,
       whatWentWrong: "Debugging the interactive visualization took longer than learning the actual physics behind it."
     },
@@ -33,9 +33,9 @@ export const portfolioData = {
       title: "Kartini Reactor Power Prediction using LSTM",
       period: "Feb 2026 – Present",
       category: "Machine Learning",
-      description: "A Stacked LSTM deep learning model predicting TRIGA Mark II reactor power dynamics based on physical reactivity proxy and control rod movements. Built with an interactive Streamlit simulator.",
-      tech: ["Python", "TensorFlow", "Streamlit"],
-      link: "#",
+      description: "Stacked LSTM surrogate model that predicts TRIGA Mark II power from control rod movements, using reactivity features built from the reactor's rod-worth calibration curve. Benchmarked against Linear Regression, Random Forest, SimpleRNN, and GRU. On one startup test session it held 1.1 kW RMSE over a 15-minute closed-loop run; GRU did better on longer step-up/step-down maneuvers. Includes a Streamlit what-if simulator.",
+      tech: ["Python", "TensorFlow", "Scikit-learn", "Pandas", "Streamlit"],
+      link: "https://github.com/Sanssin/kartini-reactor-power-prediction-using-LSTM",
       featured: true,
       whatWentWrong: "The model initially got lazy and only predicted steady-states. Had to aggressively downsample the steady-state data to force it to learn actual reactor transients."
     },
@@ -63,6 +63,17 @@ export const portfolioData = {
       whatWentWrong: "The flame sensor was too sensitive. It triggered an alarm when someone lit a stove 10 meters away."
     },
     {
+      id: "esp32-oscilloscope",
+      title: "ESP32 Oscilloscope",
+      period: "Dec 2025",
+      category: "Embedded & IoT",
+      description: "A PC-based oscilloscope for 0-10V signals. An ESP32 samples the input through I2S DMA and sends it over serial to a PyQt5 GUI with trigger modes, frequency, and peak-to-peak readouts.",
+      tech: ["ESP32", "C++", "Python", "PyQt5"],
+      link: "https://github.com/Sanssin/esp32-oscilloscope",
+      featured: false,
+      whatWentWrong: "ESP32 pins tolerate 3.3V and I wanted to measure 10V. Two resistors are all that stand between this project and a dead chip."
+    },
+    {
       id: "radioactive-decay",
       title: "Radioactive Decay Activity Calculator",
       period: "May 2024 – Jun 2024",
@@ -80,7 +91,7 @@ export const portfolioData = {
       category: "Embedded & IoT",
       description: "A time-based automated irrigation system integrating an RTC module to control pump activation.",
       tech: ["Arduino", "RTC", "Relays"],
-      link: "#",
+      link: "https://github.com/Sanssin/Smart-Irrigation-System-based-Time-using-Arduino-and-RTC",
       featured: false,
       whatWentWrong: "Wired the relay backwards. The pump watered the plants when it was supposed to be off."
     },
@@ -121,9 +132,14 @@ export const portfolioData = {
   ],
   experience: [
     {
-      role: "Student Worker – Computer and Technical Design Laboratory",
-      company: "Polytechnic Institute of Nuclear Technology",
-      period: "May 2024 – Jun 2024"
+      role: "Intern, AI-PSG Division",
+      company: "PT Control Systems Arena Para Nusa (PTCS)",
+      period: "July 2026 – January 2027",
+      highlights: [
+        "PLTU Nagan Raya steam power plant retrofit",
+        "PLTGU Sengkang combined-cycle power plant retrofit",
+        "MPS procurement for Sintong, Pertamina Hulu Rokan"
+      ]
     },
     {
       role: "Head of Research and Technology Division",
@@ -136,9 +152,9 @@ export const portfolioData = {
       period: "Feb 2025 – Mar 2025"
     },
     {
-      role: "Incoming Intern, AI-PSG Division",
-      company: "PT Control Systems Arena Para Nusa (PTCS)",
-      period: "July 2026 – January 2027"
+      role: "Student Worker – Computer and Technical Design Laboratory",
+      company: "Polytechnic Institute of Nuclear Technology",
+      period: "May 2024 – Jun 2024"
     }
   ],
   certifications: [
@@ -174,9 +190,9 @@ export const portfolioData = {
     }
   ],
   skills: {
-    instrumentation: ["Raspberry Pi", "Arduino", "ESP32", "Sensor Interfacing (I2C, ADC)"],
-    web: ["JavaScript", "React", "Next.js", "Laravel", "PHP"],
-    dataML: ["Python", "ML Fundamentals", "Pandas", "TensorFlow"],
+    instrumentation: ["Raspberry Pi", "Arduino", "ESP32", "C++", "Sensor Interfacing (I2C, ADC)"],
+    web: ["JavaScript", "React", "Next.js", "FastAPI", "Laravel", "PHP"],
+    dataML: ["Python", "ML Fundamentals", "Pandas", "Scikit-learn", "TensorFlow", "Streamlit"],
     learning: ["Git", "GitHub", "Bash"]
   }
 };
