@@ -50,7 +50,7 @@ export default function Experience() {
                 </div>
                 
                 {/* Content */}
-                <div className={`w-full md:w-1/2 pl-12 md:pl-0 ${isEven ? "md:pr-16 md:text-right" : "md:pl-16"}`}>
+                <div className={`w-full md:w-1/2 pl-12 md:pl-0 ${isEven ? "md:pl-16" : "md:pr-16 md:text-right"}`}>
                   <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 rounded-xl group-hover:border-accent/50 group-hover:shadow-[0_0_30px_rgba(0,255,204,0.1)] transition-all duration-300">
                     <span className="inline-block px-3 py-1 mb-4 text-xs font-mono rounded-full bg-accent/10 text-accent border border-accent/20">
                       {exp.period}
